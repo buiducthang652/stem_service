@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "library",
+  "info": {
+    "singularName": "thu-vien",
+    "pluralName": "library",
+    "displayName": "Thư viện"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "danhmuc": {
+      "type": "enumeration",
+      "enum": [
+        "tailieu",
+        "album"
+      ]
+    },
+    "content": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "international_partners",
+  "info": {
+    "singularName": "doi-tac-quoc-te",
+    "pluralName": "international-partners",
+    "displayName": "Đối tác quốc tế"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "img": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

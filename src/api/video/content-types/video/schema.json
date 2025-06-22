@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "videos",
+  "info": {
+    "singularName": "video",
+    "pluralName": "videos",
+    "displayName": "Video"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "url": {
+      "type": "string"
+    },
+    "year": {
+      "type": "enumeration",
+      "enum": [
+        "n2025",
+        "n2024",
+        "n2023",
+        "n2022",
+        "n2019"
+      ]
+    },
+    "school": {
+      "type": "enumeration",
+      "enum": [
+        "dshphn"
+      ]
+    }
+  }
+}
