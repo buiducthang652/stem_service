@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_shared_thong_bao_cuoc_this",
+  "info": {
+    "displayName": "ThongBaoCuocThi",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "mainTitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "deadlineTitle": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "registerButtonText": {
+      "type": "string"
+    },
+    "registerButtonLink": {
+      "type": "string"
+    },
+    "downloadButtonText": {
+      "type": "string"
+    },
+    "downloadButtonLink": {
+      "type": "string"
+    },
+    "isVisible": {
+      "type": "boolean"
+    },
+    "deadlineDate": {
+      "type": "string"
+    },
+    "isVisibleDeadline": {
+      "type": "boolean"
+    }
+  }
+}

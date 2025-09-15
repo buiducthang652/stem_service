@@ -1,0 +1,56 @@
+{
+  "kind": "singleType",
+  "collectionName": "trang_lien_hes",
+  "info": {
+    "singularName": "trang-lien-he",
+    "pluralName": "trang-lien-hes",
+    "displayName": "Trang Liên Hệ",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "des": {
+      "type": "blocks",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "thong_tin_lien_he": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "form-lien-he.thong-tin-lien-he",
+      "repeatable": false
+    },
+    "cau_hoi_thuong_gap": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "hoi-dap.cau-hoi-thuong-gap",
+      "repeatable": false
+    }
+  }
+}

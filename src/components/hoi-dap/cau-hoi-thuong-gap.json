@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_hoi_dap_cau_hoi_thuong_gaps",
+  "info": {
+    "displayName": "Câu Hỏi Thường Gặp"
+  },
+  "options": {},
+  "attributes": {
+    "CauHoiThuongGap": {
+      "type": "component",
+      "repeatable": true,
+      "component": "hoi-dap.hoi-and-dap"
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

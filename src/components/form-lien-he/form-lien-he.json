@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_form_lien_he_form_lien_he",
+  "info": {
+    "displayName": "Form Liên Hệ",
+    "icon": "check"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "name_placeholder": {
+      "type": "string"
+    },
+    "email_placeholder": {
+      "type": "string"
+    },
+    "phone_placeholder": {
+      "type": "string"
+    },
+    "subject_placeholder": {
+      "type": "string"
+    },
+    "message_placeholder": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    }
+  }
+}

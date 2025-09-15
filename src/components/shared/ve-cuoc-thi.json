@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_shared_ve_cuoc_this",
+  "info": {
+    "displayName": "VeCuocThi",
+    "icon": "apps",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "aboutContestTitle": {
+      "type": "string"
+    },
+    "missionTitle": {
+      "type": "string"
+    },
+    "missionContent": {
+      "type": "blocks"
+    },
+    "audScopeTitle": {
+      "type": "string"
+    },
+    "audienceScope": {
+      "type": "blocks"
+    },
+    "timelineTitle": {
+      "type": "string"
+    },
+    "registration": {
+      "type": "blocks"
+    },
+    "aboutContestIntro": {
+      "type": "blocks"
+    }
+  }
+}

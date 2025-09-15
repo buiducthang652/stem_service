@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Trang chủ"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "contestAnnouncement": {
+      "type": "component",
+      "component": "shared.thong-bao-cuoc-thi",
+      "repeatable": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "schools": {
+      "type": "component",
+      "component": "sections.school",
+      "repeatable": true
+    }
+  }
+}

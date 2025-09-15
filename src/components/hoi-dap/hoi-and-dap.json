@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_hoi_dap_hoi_and_daps",
+  "info": {
+    "displayName": "Hỏi & Đáp"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "blocks"
+    }
+  }
+}

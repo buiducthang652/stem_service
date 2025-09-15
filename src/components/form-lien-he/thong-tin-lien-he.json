@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_form_lien_he_thong_tin_lien_he",
+  "info": {
+    "displayName": "Thông Tin Liên Hệ"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "email": {
+      "type": "email"
+    },
+    "working_hours": {
+      "type": "string"
+    },
+    "phone_numbers": {
+      "type": "component",
+      "repeatable": true,
+      "component": "form-lien-he.so-dien-thoai"
+    }
+  }
+}

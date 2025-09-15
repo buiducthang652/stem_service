@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_sections_level_cards",
+  "info": {
+    "displayName": "Level Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "gradeRange": {
+      "type": "string"
+    },
+    "durationMinutes": {
+      "type": "string"
+    },
+    "questionCount": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "link": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.link"
+    }
+  }
+}

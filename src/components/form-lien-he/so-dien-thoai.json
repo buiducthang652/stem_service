@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_form_lien_he_so_dien_thoais",
+  "info": {
+    "displayName": "Số Điện Thoại",
+    "icon": "feather"
+  },
+  "options": {},
+  "attributes": {
+    "phone_number": {
+      "type": "string"
+    }
+  }
+}

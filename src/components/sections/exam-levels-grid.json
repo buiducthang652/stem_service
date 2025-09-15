@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_sections_exam_levels_grids",
+  "info": {
+    "displayName": "Exam Levels Grid"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "blocks"
+    },
+    "datesubheading": {
+      "type": "string"
+    },
+    "schoolLevel": {
+      "type": "string"
+    },
+    "stemField": {
+      "type": "string"
+    },
+    "quesion": {
+      "type": "string"
+    },
+    "titleLevel": {
+      "type": "string"
+    },
+    "desLevel": {
+      "type": "blocks"
+    },
+    "levels": {
+      "type": "component",
+      "component": "sections.level-card",
+      "repeatable": true
+    }
+  }
+}

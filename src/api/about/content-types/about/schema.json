@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "Giới thiệu",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "contestAnnouncement": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.thong-bao-cuoc-thi",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "aboutContest": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.ve-cuoc-thi"
+    }
+  }
+}
